@@ -1,0 +1,12 @@
+{
+  "name": "incentive",
+  "version": "1.0.0",
+  "description": "Chrome extension for incentives",
+  "main": "extension/incentive.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
