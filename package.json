@@ -1,0 +1,12 @@
+{
+  "name": "incentive",
+  "version": "0.1.0",
+  "description": "Chrome extension for tracking time remaining and age",
+  "main": "extension/incentive.js",
+  "scripts": {
+    "test": "node extension/test.js"
+  },
+  "keywords": ["chrome-extension", "time", "age"],
+  "author": "NickEngmann",
+  "license": "MIT"
+}
