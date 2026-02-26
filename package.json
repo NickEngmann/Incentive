@@ -1,0 +1,11 @@
+{
+  "name": "incentive-extension",
+  "version": "1.0.0",
+  "description": "Incentive Chrome Extension",
+  "main": "extension/incentive.js",
+  "scripts": {
+    "test": "node test_extension.js"
+  },
+  "keywords": ["chrome-extension"],
+  "license": "MIT"
+}
