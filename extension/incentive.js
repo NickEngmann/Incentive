@@ -9,7 +9,12 @@ var goalYear = 2023;
 var storage = {};
 var stor = true;
 
-if (localStorage && localStorage.getItem('list')) {
+if (typeof localStorage !== 'undefined') {
+    storage = JSON.parse(localStorage.getItem('incentive')) || {};
+    stor = true;
+} else {
+    stor = false;
+}calStorage.getItem('list')) {
  storage = JSON.parse(localStorage.getItem('list'));
   }
   else {
