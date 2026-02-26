@@ -1,0 +1,11 @@
+{
+  "name": "incentive",
+  "version": "0.1.0",
+  "description": "Chrome extension for customizing incentive messages",
+  "main": "extension/incentive.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["chrome-extension", "incentive", "motivation"],
+  "license": "MIT"
+}
