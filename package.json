@@ -1,0 +1,16 @@
+{
+  "name": "incentive",
+  "version": "0.1.0",
+  "description": "Chrome extension for age-based goal setting and habit tracking",
+  "main": "extension/incentive.js",
+  "scripts": {
+    "test": "mocha test_incentive.js",
+    "test:watch": "mocha --watch test_incentive.js"
+  },
+  "keywords": ["chrome-extension", "goals", "habits"],
+  "author": "NickEngmann",
+  "license": "MIT",
+  "devDependencies": {
+    "mocha": "^10.0.0"
+  }
+}
